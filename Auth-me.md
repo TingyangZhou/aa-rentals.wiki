@@ -1,0 +1,4 @@
+The scorecard contains the following requirement: 
+'Within the modal, the "Log in" button must be disabled anytime the username is less than 4 characters or the password is less than 6 characters.'
+
+However, this can be confusing because I click submit button and nothing happened when username is less than 4 characters or the password is less than 6 characters. A hint word cannot be triggered by submission button because it is disabled. If i add hint initially before submission button is hit, the hint would look unprofessional on a login page initially. The solution could be using onchange to add hint. I can come back later to fix this if i have time.
